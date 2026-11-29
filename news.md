@@ -14,6 +14,8 @@ title: "LI Yifeng"
 
 ### Nov
 
+- 27
+  - Prof. Yifang Ma of the **Southern University of Science and Technology**, China, joined my research on institutional premiums in venue placement
 - 17
   - Our paper *"Developing a Decision-Support Tool for Gameful Systems: An Iterative Approach to User Study Planning"* was published in the **GALA 2026 Doctoral Symposium and Work in Progress** proceedings (Communications in Computer and Information Science, Springer)
 - 13
