@@ -12,9 +12,6 @@ title: "LI Yifeng"
 
 ## Working Papers
 
-- **Dec 2026**
-  - *A Healthy Appetite: When Language Models Have Taste* ([Preprint](https://assets.yifen9.li/projects/next-crawl/papers/preprint/healthy-appetite.pdf) / [DOI](https://doi.org/10.5281/zenodo.24978295))
-    - **Y. Li**
 - **Nov 2026**
   - *Research Records Distinguish Japanese Women's Universities* ([Preprint](https://assets.yifen9.li/projects/scholar-wu/papers/preprint/womens-universities.pdf) / [DOI](https://doi.org/10.5281/zenodo.24978284) / [Code](https://doi.org/10.5281/zenodo.23928744))
     - **Y. Li**
