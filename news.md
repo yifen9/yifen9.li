@@ -14,6 +14,8 @@ title: "LI Yifeng"
 
 ### Dec
 
+- 15
+  - My website (clarelab.moe) reached **100,000 unique visitors**
 - 06
   - My website **allXiv** went online at https://allxiv.org
 
