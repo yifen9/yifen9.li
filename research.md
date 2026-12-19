@@ -12,6 +12,23 @@ title: "LI Yifeng"
 
 ## Working Papers
 
+- **Dec 2026**
+  - *QBF with Few Existential Variables at Bounded Alternation* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/qbf-few-existential-variables-bounded-alternation.pdf) / [DOI](https://doi.org/10.5281/zenodo.25402908) / [Code](https://github.com/yifen9/math/tree/main/papers/P0001))
+    - **Y. Li**
+  - *Time-Space Trade-Offs for Resolution and k-DNF Resolution* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/time-space-trade-offs-resolution-k-dnf-resolution.pdf) / [DOI](https://doi.org/10.5281/zenodo.25402495) / [Code](https://github.com/yifen9/math/tree/main/papers/P0002))
+    - **Y. Li**
+  - *A Round Hierarchy for Cohomological k-Consistency* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/round-hierarchy-cohomological-k-consistency.pdf) / [DOI](https://doi.org/10.5281/zenodo.25402489) / [Code](https://github.com/yifen9/math/tree/main/papers/P0003))
+    - **Y. Li**
+  - *A Degree Threshold for Refuting Random CNFs with Products of Low-Degree Polynomials* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/degree-threshold-refuting-random-cnfs-products-low-degree-polynomials.pdf) / [DOI](https://doi.org/10.5281/zenodo.25404084) / [Code](https://github.com/yifen9/math/tree/main/papers/P0004))
+    - **Y. Li**
+  - *Conversion Rates between Four-Party Tensors That Agree under Every Grouping* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/conversion-rates-four-party-tensors-agree-under-every-grouping.pdf) / [DOI](https://doi.org/10.5281/zenodo.25404884) / [Code](https://github.com/yifen9/math/tree/main/papers/P0005))
+    - **Y. Li**
+  - *Entropy Functions of at Most Seven Subgroups of (Z/4)^3 × (Z/2)^r Are Sums of Rank Functions over GF(2) and GF(7)* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/entropy-functions-seven-subgroups-rank-functions-gf2-gf7.pdf) / [DOI](https://doi.org/10.5281/zenodo.25405739) / [Code](https://github.com/yifen9/math/tree/main/papers/P0006))
+    - **Y. Li**
+  - *Hamming Approximation of Unique 3-SAT Solutions at Half the Length with Inverse Square Root Advantage* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/hamming-approximation-unique-3sat-half-length-inverse-square-root-advantage.pdf) / [DOI](https://doi.org/10.5281/zenodo.25405995) / [Code](https://github.com/yifen9/math/tree/main/papers/P0007))
+    - **Y. Li**
+  - *3-SAT under Small-Bias Promises on the Distribution of Satisfying Assignments* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/3sat-small-bias-promises-distribution-satisfying-assignments.pdf) / [DOI](https://doi.org/10.5281/zenodo.25415818) / [Code](https://github.com/yifen9/math/tree/main/papers/P0008))
+    - **Y. Li**
 - **Nov 2026**
   - *Research Records Distinguish Japanese Women's Universities* ([Preprint](https://assets.yifen9.li/projects/scholar-wu/papers/preprint/womens-universities.pdf) / [DOI](https://doi.org/10.5281/zenodo.24978284) / [Code](https://doi.org/10.5281/zenodo.23928744))
     - **Y. Li**
