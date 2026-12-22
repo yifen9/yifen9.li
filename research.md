@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *A Characterisation of Simultaneous Min-Entropy Smoothing* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/characterisation-simultaneous-min-entropy-smoothing.pdf) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
+    - **Y. Li**
   - *3-SAT under Small-Bias Promises on the Distribution of Satisfying Assignments* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/3sat-small-bias-promises-distribution-satisfying-assignments.pdf) / [DOI](https://doi.org/10.5281/zenodo.25415818) / [Code](https://github.com/yifen9/math/tree/main/papers/P0008))
     - **Y. Li**
   - *Hamming Approximation of Unique 3-SAT Solutions at Half the Length with Inverse Square Root Advantage* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/hamming-approximation-unique-3sat-half-length-inverse-square-root-advantage.pdf) / [DOI](https://doi.org/10.5281/zenodo.25405995) / [Code](https://github.com/yifen9/math/tree/main/papers/P0007))

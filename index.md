@@ -44,7 +44,7 @@ title: "LI Yifeng"
     </p>
 
     <p>
-      My research interests lie in computational complexity and the science of science.
+      My research interests lie in the science of science and computational complexity.
     </p>
   </div>
 
@@ -55,7 +55,7 @@ title: "LI Yifeng"
     </p>
 
     <p>
-      His research interests lie in computational complexity and the science of science.
+      His research interests lie in the science of science and computational complexity.
     </p>
   </div>
 </div>
