@@ -8,6 +8,7 @@ title: "LI Yifeng"
 
 # Projects
 
+- math, Dec 2026 ([GitHub](https://github.com/clareLab/math) / [Website](https://math.clarelab.moe))
 - allXiv, Dec 2026 ([Website](https://allxiv.org))
 - AllRankings, Nov 2026 ([GitHub](https://github.com/clareLab/scholar-ar) / [Website](https://ar.clarelab.moe) / [Poster](https://clarelab.moe/gallery/11))
 - Mofufu Bot, Oct 2026 ([Website](https://mofufu.clarelab.moe))
