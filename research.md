@@ -13,6 +13,18 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *A Sharp Lower Bound for the Gaussian First Moment of a Convex Cone* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/sharp-lower-bound-gaussian-first-moment-convex-cone.pdf) / [DOI](https://doi.org/10.5281/zenodo.25561171) / [Code](https://github.com/yifen9/math/tree/main/papers/P0015))
+    - **Y. Li**
+  - *In the Graph Model, Holographic Entropy Inequalities Satisfied by Every Bulk Grouping Can Fail on the Boundary* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/graph-model-holographic-entropy-inequalities-bulk-grouping-fail-boundary.pdf) / [DOI](https://doi.org/10.5281/zenodo.25553826) / [Code](https://github.com/yifen9/math/tree/main/papers/P0014))
+    - **Y. Li**
+  - *Symmetric Multilinear Forms of Bounded Partition Rank and Non-Classical Polynomials: Polynomial Bounds in Every Characteristic* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/symmetric-multilinear-forms-bounded-partition-rank-non-classical-polynomials.pdf) / [DOI](https://doi.org/10.5281/zenodo.25554741) / [Code](https://github.com/yifen9/math/tree/main/papers/P0013))
+    - **Y. Li**
+  - *Almost Commuting Permutations Are Close to Commuting Permutations with the Optimal Exponent* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/almost-commuting-permutations-close-commuting-permutations-optimal-exponent.pdf) / [DOI](https://doi.org/10.5281/zenodo.25535575) / [Code](https://github.com/yifen9/math/tree/main/papers/P0012))
+    - **Y. Li**
+  - *Operator Solutions of Linear Systems over Odd Moduli Detect Nontrivial Words in Finitely Presented Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/operator-solutions-linear-systems-odd-moduli-detect-nontrivial-words-finitely-presented-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25534010) / [Code](https://github.com/yifen9/math/tree/main/papers/P0011))
+    - **Y. Li**
+  - *Almost Commuting Pairs of Matrices Are Close in Rank to Commuting Pairs* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/almost-commuting-pairs-matrices-close-rank-commuting-pairs.pdf) / [DOI](https://doi.org/10.5281/zenodo.25529035) / [Code](https://github.com/yifen9/math/tree/main/papers/P0010))
+    - **Y. Li**
   - *A Characterisation of Simultaneous Min-Entropy Smoothing* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/characterisation-simultaneous-min-entropy-smoothing.pdf) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
     - **Y. Li**
   - *3-SAT under Small-Bias Promises on the Distribution of Satisfying Assignments* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/3sat-small-bias-promises-distribution-satisfying-assignments.pdf) / [DOI](https://doi.org/10.5281/zenodo.25415818) / [Code](https://github.com/yifen9/math/tree/main/papers/P0008))
