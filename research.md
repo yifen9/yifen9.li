@@ -13,6 +13,20 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Finite-Dimensional Operator Solutions of Incidence Systems of Prisms and Near-Additive Maps on the Integers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-dimensional-operator-solutions-incidence-systems-prisms-near-additive-maps.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616220) / [Code](https://github.com/yifen9/math/tree/main/papers/P0023))
+    - **Y. Li**
+  - *Multiple Zeros of Primitive Functions of the Selberg Class at the Zeros of the Riemann Zeta Function* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/multiple-zeros-primitive-functions-selberg-class-zeros-riemann-zeta.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616218) / [Code](https://github.com/yifen9/math/tree/main/papers/P0022))
+    - **Y. Li**
+  - *Embeddings into Kazhdan Groups That Extend Normal p-Chains, and Mod p Ranks That Depend on the Chain* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/embeddings-kazhdan-groups-normal-p-chains-mod-p-ranks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616210) / [Code](https://github.com/yifen9/math/tree/main/papers/P0021))
+    - **Y. Li**
+  - *Classical Communication in the Quasiprobability Simulation of Bipartite Operations: Separations for Unitaries and a Bound Linear in the Local Dimensions* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/classical-communication-quasiprobability-simulation-bipartite-operations.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616208) / [Code](https://github.com/yifen9/math/tree/main/papers/P0020))
+    - **Y. Li**
+  - *Average Cut Entropy and Sparse Product Approximations of Quantum States and Unitaries* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/average-cut-entropy-sparse-product-approximations-quantum-states-unitaries.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616204) / [Code](https://github.com/yifen9/math/tree/main/papers/P0019))
+    - **Y. Li**
+  - *The Strong Inverse Conjecture for the Gowers U^{k+1} Norm Fails over F_p for k ≥ p+3, and Finite p-Homogeneous Nilspaces of Step at Most p+2 Are Sub-Abelian* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/strong-inverse-conjecture-gowers-norm-fails-finite-p-homogeneous-nilspaces-sub-abelian.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616197) / [Code](https://github.com/yifen9/math/tree/main/papers/P0018))
+    - **Y. Li**
+  - *Girth Bounds and Characteristic-Dependent Linear Coding Capacity in Undirected Multiple-Unicast Networks* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/girth-bounds-characteristic-dependent-linear-coding-capacity-undirected-multiple-unicast-networks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616191) / [Code](https://github.com/yifen9/math/tree/main/papers/P0017))
+    - **Y. Li**
   - *A Sharp Lower Bound for the Gaussian First Moment of a Convex Cone* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/sharp-lower-bound-gaussian-first-moment-convex-cone.pdf) / [DOI](https://doi.org/10.5281/zenodo.25561171) / [Code](https://github.com/yifen9/math/tree/main/papers/P0015))
     - **Y. Li**
   - *In the Graph Model, Holographic Entropy Inequalities Satisfied by Every Bulk Grouping Can Fail on the Boundary* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/graph-model-holographic-entropy-inequalities-bulk-grouping-fail-boundary.pdf) / [DOI](https://doi.org/10.5281/zenodo.25553826) / [Code](https://github.com/yifen9/math/tree/main/papers/P0014))
@@ -21,7 +35,7 @@ title: "LI Yifeng"
     - **Y. Li**
   - *Almost Commuting Permutations Are Close to Commuting Permutations with the Optimal Exponent* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/almost-commuting-permutations-close-commuting-permutations-optimal-exponent.pdf) / [DOI](https://doi.org/10.5281/zenodo.25535575) / [Code](https://github.com/yifen9/math/tree/main/papers/P0012))
     - **Y. Li**
-  - *Operator Solutions of Linear Systems over Odd Moduli Detect Nontrivial Words in Finitely Presented Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/operator-solutions-linear-systems-odd-moduli-detect-nontrivial-words-finitely-presented-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25534010) / [Code](https://github.com/yifen9/math/tree/main/papers/P0011))
+  - *Operator Solutions of Linear Systems over Every Modulus Detect Nontrivial Words in Finitely Presented Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/operator-solutions-linear-systems-every-modulus-detect-nontrivial-words-finitely-presented-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25534010) / [Code](https://github.com/yifen9/math/tree/main/papers/P0011))
     - **Y. Li**
   - *Almost Commuting Pairs of Matrices Are Close in Rank to Commuting Pairs* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/almost-commuting-pairs-matrices-close-rank-commuting-pairs.pdf) / [DOI](https://doi.org/10.5281/zenodo.25529035) / [Code](https://github.com/yifen9/math/tree/main/papers/P0010))
     - **Y. Li**
