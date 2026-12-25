@@ -13,17 +13,17 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
-  - *Finite-Dimensional Operator Solutions of Incidence Systems of Prisms and Near-Additive Maps on the Integers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-dimensional-operator-solutions-incidence-systems-prisms-near-additive-maps.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616220) / [Code](https://github.com/yifen9/math/tree/main/papers/P0023))
+  - *Finite-Dimensional Solutions of Prism Incidence Systems and Rank Stability on the Integers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-dimensional-solutions-prism-incidence-systems-rank-stability-integers.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616220) / [Code](https://github.com/yifen9/math/tree/main/papers/P0023))
     - **Y. Li**
   - *Multiple Zeros of Primitive Functions of the Selberg Class at the Zeros of the Riemann Zeta Function* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/multiple-zeros-primitive-functions-selberg-class-zeros-riemann-zeta.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616218) / [Code](https://github.com/yifen9/math/tree/main/papers/P0022))
     - **Y. Li**
-  - *Embeddings into Kazhdan Groups That Extend Normal p-Chains, and Mod p Ranks That Depend on the Chain* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/embeddings-kazhdan-groups-normal-p-chains-mod-p-ranks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616210) / [Code](https://github.com/yifen9/math/tree/main/papers/P0021))
+  - *Chain-Dependent Mod p Ranks in Kazhdan Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/chain-dependent-mod-p-ranks-kazhdan-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616210) / [Code](https://github.com/yifen9/math/tree/main/papers/P0021))
     - **Y. Li**
-  - *Classical Communication in the Quasiprobability Simulation of Bipartite Operations: Separations for Unitaries and a Bound Linear in the Local Dimensions* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/classical-communication-quasiprobability-simulation-bipartite-operations.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616208) / [Code](https://github.com/yifen9/math/tree/main/papers/P0020))
+  - *The Advantage of Classical Communication in Quantum Circuit Cutting* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/advantage-classical-communication-quantum-circuit-cutting.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616208) / [Code](https://github.com/yifen9/math/tree/main/papers/P0020))
     - **Y. Li**
   - *Average Cut Entropy and Sparse Product Approximations of Quantum States and Unitaries* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/average-cut-entropy-sparse-product-approximations-quantum-states-unitaries.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616204) / [Code](https://github.com/yifen9/math/tree/main/papers/P0019))
     - **Y. Li**
-  - *The Strong Inverse Conjecture for the Gowers U^{k+1} Norm Fails over F_p for k ≥ p+3, and Finite p-Homogeneous Nilspaces of Step at Most p+2 Are Sub-Abelian* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/strong-inverse-conjecture-gowers-norm-fails-finite-p-homogeneous-nilspaces-sub-abelian.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616197) / [Code](https://github.com/yifen9/math/tree/main/papers/P0018))
+  - *The Strong Inverse Conjecture for Gowers Norms over Prime Fields and the Structure of p-Homogeneous Nilspaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/strong-inverse-conjecture-gowers-norms-prime-fields-structure-p-homogeneous-nilspaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616197) / [Code](https://github.com/yifen9/math/tree/main/papers/P0018))
     - **Y. Li**
   - *Girth Bounds and Characteristic-Dependent Linear Coding Capacity in Undirected Multiple-Unicast Networks* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/girth-bounds-characteristic-dependent-linear-coding-capacity-undirected-multiple-unicast-networks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616191) / [Code](https://github.com/yifen9/math/tree/main/papers/P0017))
     - **Y. Li**
