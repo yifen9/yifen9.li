@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Commutativity Gadgets for Quantum Constraint Satisfaction: Model Separations and the Complexity of Recognition* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/commutativity-gadgets-quantum-constraint-satisfaction-model-separations-complexity-recognition.pdf) / [DOI](https://doi.org/10.5281/zenodo.25693940) / [Code](https://github.com/yifen9/math/tree/main/papers/P0025))
+    - **Y. Li**
   - *Prefix Counts and Finite Automata for Interval Partitions of the Boolean Lattice* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/prefix-counts-finite-automata-interval-partitions-boolean-lattice.pdf) / [DOI](https://doi.org/10.5281/zenodo.25693739) / [Code](https://github.com/yifen9/math/tree/main/papers/P0029))
     - **Y. Li**
   - *Weak Recovery and Weak Detection in Gaussian Channels with Sharp Relative-Entropy and Binary Classification Bounds* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/weak-recovery-weak-detection-gaussian-channels-sharp-relative-entropy-binary-classification-bounds.pdf) / [DOI](https://doi.org/10.5281/zenodo.25693350) / [Code](https://github.com/yifen9/math/tree/main/papers/P0047))
