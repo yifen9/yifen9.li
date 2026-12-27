@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Ingleton Stability and Induced Matchings of Linear Size: A Converse for Palette Parity Laws* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/ingleton-stability-induced-matchings-linear-size-converse-palette-parity-laws.pdf) / [DOI](https://doi.org/10.5281/zenodo.25694516) / [Code](https://github.com/yifen9/math/tree/main/papers/P0050))
+    - **Y. Li**
   - *Product Correlations and Polynomial Inverse Transfer for Gowers Norms on Groups of Coprime Torsion* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/product-correlations-polynomial-inverse-transfer-gowers-norms-groups-coprime-torsion.pdf) / [DOI](https://doi.org/10.5281/zenodo.25693982) / [Code](https://github.com/yifen9/math/tree/main/papers/P0026))
     - **Y. Li**
   - *Commutativity Gadgets for Quantum Constraint Satisfaction: Model Separations and the Complexity of Recognition* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/commutativity-gadgets-quantum-constraint-satisfaction-model-separations-complexity-recognition.pdf) / [DOI](https://doi.org/10.5281/zenodo.25693940) / [Code](https://github.com/yifen9/math/tree/main/papers/P0025))
