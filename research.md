@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *The Cost of Labels in Exclusion and Interchange, and Reversals of Comparison with Independent Walks* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/cost-labels-exclusion-interchange-reversals-comparison-independent-walks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695223) / [Code](https://github.com/yifen9/math/tree/main/papers/P0049))
+    - **Y. Li**
   - *Finite Rank Tests for Hyperfinite Families of Modules and a Counterexample to Elek's Rank Approximation Conjecture* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-rank-tests-hyperfinite-families-modules-counterexample-elek-rank-approximation-conjecture.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695074) / [Code](https://github.com/yifen9/math/tree/main/papers/P0032))
     - **Y. Li**
   - *Ingleton Stability and Induced Matchings of Linear Size: A Converse for Palette Parity Laws* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/ingleton-stability-induced-matchings-linear-size-converse-palette-parity-laws.pdf) / [DOI](https://doi.org/10.5281/zenodo.25694516) / [Code](https://github.com/yifen9/math/tree/main/papers/P0050))
