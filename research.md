@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Conditional Entropy and Actions of Sofic Groups on Hadamard Spaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/conditional-entropy-actions-sofic-groups-hadamard-spaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695358) / [Code](https://github.com/yifen9/math/tree/main/papers/P0028))
+    - **Y. Li**
   - *Spectral Gap and Rank-Metric Repair for Unitary Commutants* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-gap-rank-metric-repair-unitary-commutants.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695303) / [Code](https://github.com/yifen9/math/tree/main/papers/P0048))
     - **Y. Li**
   - *The Cost of Labels in Exclusion and Interchange, and Reversals of Comparison with Independent Walks* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/cost-labels-exclusion-interchange-reversals-comparison-independent-walks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695223) / [Code](https://github.com/yifen9/math/tree/main/papers/P0049))
