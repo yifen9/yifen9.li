@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Chain-Dependent Mod p Homology Growth of Compact Special Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/chain-dependent-mod-p-homology-growth-compact-special-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25688363) / [Code](https://github.com/yifen9/math/tree/main/papers/P0037))
+    - **Y. Li**
   - *Partition Entropy of Coinduction along Separating Chains of Finite Quotients* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/partition-entropy-coinduction-separating-chains-finite-quotients.pdf) / [DOI](https://doi.org/10.5281/zenodo.25688206) / [Code](https://github.com/yifen9/math/tree/main/papers/P0046))
     - **Y. Li**
   - *Arbitrary Finite-Replica Phases for Uniformly A1-Admissible Lattice States* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/arbitrary-finite-replica-phases-uniformly-a1-admissible-lattice-states.pdf) / [DOI](https://doi.org/10.5281/zenodo.25688083) / [Code](https://github.com/yifen9/math/tree/main/papers/P0040))
