@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Approximate Symmetry of Multilinear Forms over Arbitrary Fields* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/approximate-symmetry-multilinear-forms-arbitrary-fields.pdf) / [DOI](https://doi.org/10.5281/zenodo.25678272) / [Code](https://github.com/yifen9/math/tree/main/papers/P0038))
+    - **Y. Li**
   - *Spectral Sparsification of Cayley Graphs with Logarithmically Many Generators* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-sparsification-cayley-graphs-logarithmically-many-generators.pdf) / [DOI](https://doi.org/10.5281/zenodo.25676266) / [Code](https://github.com/yifen9/math/tree/main/papers/P0035))
     - **Y. Li**
   - *Comparison of Gaussian Noise-Stability Deficits and a Robust Borell Inequality* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/comparison-gaussian-noise-stability-deficits-robust-borell-inequality.pdf) / [DOI](https://doi.org/10.5281/zenodo.25656705) / [Code](https://github.com/yifen9/math/tree/main/papers/P0016))
