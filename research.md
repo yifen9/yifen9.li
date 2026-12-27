@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Dyadic Examples of Nonsofic Linear Sofic Kazhdan Groups and a Minor-Count Obstruction at Generators* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/dyadic-examples-nonsofic-linear-sofic-kazhdan-groups-minor-count-obstruction-generators.pdf) / [DOI](https://doi.org/10.5281/zenodo.25698966) / [Code](https://github.com/yifen9/math/tree/main/papers/P0027))
+    - **Y. Li**
   - *Conditional Entropy and Actions of Sofic Groups on Hadamard Spaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/conditional-entropy-actions-sofic-groups-hadamard-spaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695358) / [Code](https://github.com/yifen9/math/tree/main/papers/P0028))
     - **Y. Li**
   - *Spectral Gap and Rank-Metric Repair for Unitary Commutants* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-gap-rank-metric-repair-unitary-commutants.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695303) / [Code](https://github.com/yifen9/math/tree/main/papers/P0048))
