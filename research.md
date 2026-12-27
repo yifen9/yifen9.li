@@ -17,7 +17,7 @@ title: "LI Yifeng"
     - **Y. Li**
   - *Finite-Dimensional Solutions of Prism Incidence Systems and Rank Stability on the Integers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-dimensional-solutions-prism-incidence-systems-rank-stability-integers.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616220) / [Code](https://github.com/yifen9/math/tree/main/papers/P0023))
     - **Y. Li**
-  - *Primitive Functions in the Selberg Class with a Positive Proportion of Multiple Zeros Shared with the Riemann Zeta Function* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/primitive-functions-selberg-class-positive-proportion-multiple-zeros-shared-riemann-zeta.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616218) / [Code](https://github.com/yifen9/math/tree/main/papers/P0022))
+  - *A Primitive Function in the Selberg Class with Multiple Zeros at a Positive Upper Proportion of the Simple Zeros of the Riemann Zeta Function* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/primitive-function-selberg-class-multiple-zeros-positive-upper-proportion-simple-zeros-riemann-zeta-function.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616218) / [Code](https://github.com/yifen9/math/tree/main/papers/P0022))
     - **Y. Li**
   - *Chain-Dependent Mod p Ranks in Kazhdan Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/chain-dependent-mod-p-ranks-kazhdan-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616210) / [Code](https://github.com/yifen9/math/tree/main/papers/P0021))
     - **Y. Li**
