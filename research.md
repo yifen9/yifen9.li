@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Spectral Gap and Rank-Metric Repair for Unitary Commutants* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-gap-rank-metric-repair-unitary-commutants.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695303) / [Code](https://github.com/yifen9/math/tree/main/papers/P0048))
+    - **Y. Li**
   - *The Cost of Labels in Exclusion and Interchange, and Reversals of Comparison with Independent Walks* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/cost-labels-exclusion-interchange-reversals-comparison-independent-walks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695223) / [Code](https://github.com/yifen9/math/tree/main/papers/P0049))
     - **Y. Li**
   - *Finite Rank Tests for Hyperfinite Families of Modules and a Counterexample to Elek's Rank Approximation Conjecture* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-rank-tests-hyperfinite-families-modules-counterexample-elek-rank-approximation-conjecture.pdf) / [DOI](https://doi.org/10.5281/zenodo.25695074) / [Code](https://github.com/yifen9/math/tree/main/papers/P0032))
