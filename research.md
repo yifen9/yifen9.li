@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Partition Entropy of Coinduction along Separating Chains of Finite Quotients* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/partition-entropy-coinduction-separating-chains-finite-quotients.pdf) / [DOI](https://doi.org/10.5281/zenodo.25688206) / [Code](https://github.com/yifen9/math/tree/main/papers/P0046))
+    - **Y. Li**
   - *Arbitrary Finite-Replica Phases for Uniformly A1-Admissible Lattice States* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/arbitrary-finite-replica-phases-uniformly-a1-admissible-lattice-states.pdf) / [DOI](https://doi.org/10.5281/zenodo.25688083) / [Code](https://github.com/yifen9/math/tree/main/papers/P0040))
     - **Y. Li**
   - *Comparison of Interchange Processes on Weighted Graphs and Linear-Size Quantum Cut Sparsifiers in Fixed Local Dimension* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/comparison-interchange-processes-weighted-graphs-linear-size-quantum-cut-sparsifiers-fixed-local-dimension.pdf) / [DOI](https://doi.org/10.5281/zenodo.25679024) / [Code](https://github.com/yifen9/math/tree/main/papers/P0039))
