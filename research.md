@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Comparison of Interchange Processes on Weighted Graphs and Linear-Size Quantum Cut Sparsifiers in Fixed Local Dimension* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/comparison-interchange-processes-weighted-graphs-linear-size-quantum-cut-sparsifiers-fixed-local-dimension.pdf) / [DOI](https://doi.org/10.5281/zenodo.25679024) / [Code](https://github.com/yifen9/math/tree/main/papers/P0039))
+    - **Y. Li**
   - *Rank Uncertainty Principles for Finite Group Actions and Families of Linear Maps* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-uncertainty-principles-finite-group-actions-families-linear-maps.pdf) / [DOI](https://doi.org/10.5281/zenodo.25678897) / [Code](https://github.com/yifen9/math/tree/main/papers/P0041))
     - **Y. Li**
   - *Asymptotic Minimisation of Gaussian Noise Stability at Fixed Negative Correlation* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/asymptotic-minimisation-gaussian-noise-stability-fixed-negative-correlation.pdf) / [DOI](https://doi.org/10.5281/zenodo.25678369) / [Code](https://github.com/yifen9/math/tree/main/papers/P0042))
