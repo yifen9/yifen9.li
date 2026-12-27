@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Spectral Sparsification of Cayley Graphs with Logarithmically Many Generators* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-sparsification-cayley-graphs-logarithmically-many-generators.pdf) / [DOI](https://doi.org/10.5281/zenodo.25676266) / [Code](https://github.com/yifen9/math/tree/main/papers/P0035))
+    - **Y. Li**
   - *Comparison and Stability of Gaussian Noise-Stability Deficits* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/comparison-stability-gaussian-noise-stability-deficits.pdf) / [DOI](https://doi.org/10.5281/zenodo.25656705) / [Code](https://github.com/yifen9/math/tree/main/papers/P0016))
     - **Y. Li**
   - *Finite-Dimensional Solutions of Prism Incidence Systems and Rank Stability on the Integers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-dimensional-solutions-prism-incidence-systems-rank-stability-integers.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616220) / [Code](https://github.com/yifen9/math/tree/main/papers/P0023))
