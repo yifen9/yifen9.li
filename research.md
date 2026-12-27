@@ -13,9 +13,11 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Comparison and Stability of Gaussian Noise-Stability Deficits* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/comparison-stability-gaussian-noise-stability-deficits.pdf) / [DOI](https://doi.org/10.5281/zenodo.25656705) / [Code](https://github.com/yifen9/math/tree/main/papers/P0016))
+    - **Y. Li**
   - *Finite-Dimensional Solutions of Prism Incidence Systems and Rank Stability on the Integers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/finite-dimensional-solutions-prism-incidence-systems-rank-stability-integers.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616220) / [Code](https://github.com/yifen9/math/tree/main/papers/P0023))
     - **Y. Li**
-  - *Multiple Zeros of Primitive Functions of the Selberg Class at the Zeros of the Riemann Zeta Function* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/multiple-zeros-primitive-functions-selberg-class-zeros-riemann-zeta.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616218) / [Code](https://github.com/yifen9/math/tree/main/papers/P0022))
+  - *Primitive Functions in the Selberg Class with a Positive Proportion of Multiple Zeros Shared with the Riemann Zeta Function* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/primitive-functions-selberg-class-positive-proportion-multiple-zeros-shared-riemann-zeta.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616218) / [Code](https://github.com/yifen9/math/tree/main/papers/P0022))
     - **Y. Li**
   - *Chain-Dependent Mod p Ranks in Kazhdan Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/chain-dependent-mod-p-ranks-kazhdan-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616210) / [Code](https://github.com/yifen9/math/tree/main/papers/P0021))
     - **Y. Li**
