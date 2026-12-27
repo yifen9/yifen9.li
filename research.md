@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Asymptotic Minimisation of Gaussian Noise Stability at Fixed Negative Correlation* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/asymptotic-minimisation-gaussian-noise-stability-fixed-negative-correlation.pdf) / [DOI](https://doi.org/10.5281/zenodo.25678369) / [Code](https://github.com/yifen9/math/tree/main/papers/P0042))
+    - **Y. Li**
   - *Approximate Symmetry of Multilinear Forms over Arbitrary Fields* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/approximate-symmetry-multilinear-forms-arbitrary-fields.pdf) / [DOI](https://doi.org/10.5281/zenodo.25678272) / [Code](https://github.com/yifen9/math/tree/main/papers/P0038))
     - **Y. Li**
   - *Spectral Sparsification of Cayley Graphs with Logarithmically Many Generators* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-sparsification-cayley-graphs-logarithmically-many-generators.pdf) / [DOI](https://doi.org/10.5281/zenodo.25676266) / [Code](https://github.com/yifen9/math/tree/main/papers/P0035))
