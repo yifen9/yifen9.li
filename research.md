@@ -39,7 +39,7 @@ title: "LI Yifeng"
     - **Y. Li**
   - *The Advantage of Classical Communication in Quantum Circuit Cutting* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/advantage-classical-communication-quantum-circuit-cutting.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616208) / [Code](https://github.com/yifen9/math/tree/main/papers/P0020))
     - **Y. Li**
-  - *Average Cut Entropy and Sparse Product Approximations of Quantum States and Unitaries* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/average-cut-entropy-sparse-product-approximations-quantum-states-unitaries.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616204) / [Code](https://github.com/yifen9/math/tree/main/papers/P0019))
+  - *Mean Cut Entropy, Approximate Tensor Rank, and the Cost of Product-Unitary Decompositions* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/mean-cut-entropy-approximate-tensor-rank-cost-product-unitary-decompositions.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616204) / [Code](https://github.com/yifen9/math/tree/main/papers/P0019))
     - **Y. Li**
   - *The Strong Inverse Conjecture for Gowers Norms over Prime Fields and the Structure of p-Homogeneous Nilspaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/strong-inverse-conjecture-gowers-norms-prime-fields-structure-p-homogeneous-nilspaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616197) / [Code](https://github.com/yifen9/math/tree/main/papers/P0018))
     - **Y. Li**
