@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Simultaneous Min-Entropy Smoothing of Families of Quantum Marginals* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/simultaneous-min-entropy-smoothing-families-quantum-marginals.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733808) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
+    - **Y. Li**
   - *Solution Density of Binary Semi-Linear Systems and Linear Hashing of Low-Degree Zero Sets* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/solution-density-binary-semi-linear-systems-linear-hashing-low-degree-zero-sets.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733211) / [Code](https://github.com/yifen9/math/tree/main/papers/P0051))
     - **Y. Li**
   - *Dyadic Examples of Nonsofic Linear Sofic Kazhdan Groups and a Minor-Count Obstruction at Generators* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/dyadic-examples-nonsofic-linear-sofic-kazhdan-groups-minor-count-obstruction-generators.pdf) / [DOI](https://doi.org/10.5281/zenodo.25698966) / [Code](https://github.com/yifen9/math/tree/main/papers/P0027))
