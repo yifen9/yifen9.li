@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Sparsification and Non-Redundancy of Two-Qubit Hamiltonians with a Fixed Interaction* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/sparsification-non-redundancy-two-qubit-hamiltonians-fixed-interaction.pdf) / [DOI](https://doi.org/10.5281/zenodo.25747628) / [Code](https://github.com/yifen9/math/tree/main/papers/P0057))
+    - **Y. Li**
   - *Fractional Haemers Bounds for XOR Game Graphs and Their Complements via Shared Flags* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/fractional-haemers-bounds-xor-game-graphs-complements-shared-flags.pdf) / [DOI](https://doi.org/10.5281/zenodo.25741829) / [Code](https://github.com/yifen9/math/tree/main/papers/P0043))
     - **Y. Li**
   - *Optimal-Query Storage of One Bit with Known Fault Locations and Bounded Adaptivity* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/optimal-query-storage-one-bit-known-fault-locations-bounded-adaptivity.pdf) / [DOI](https://doi.org/10.5281/zenodo.25741082) / [Code](https://github.com/yifen9/math/tree/main/papers/P0045))
