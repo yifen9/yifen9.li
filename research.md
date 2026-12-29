@@ -87,7 +87,7 @@ title: "LI Yifeng"
     - **Y. Li**
   - *Hamming Approximation of Unique 3-SAT Solutions at Half the Length with Inverse Square Root Advantage* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/hamming-approximation-unique-3sat-half-length-inverse-square-root-advantage.pdf) / [DOI](https://doi.org/10.5281/zenodo.25405995) / [Code](https://github.com/yifen9/math/tree/main/papers/P0007))
     - **Y. Li**
-  - *Entropy Functions of at Most Seven Subgroups of (Z/4)^3 × (Z/2)^r Are Sums of Rank Functions over GF(2) and GF(7)* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/entropy-functions-seven-subgroups-rank-functions-gf2-gf7.pdf) / [DOI](https://doi.org/10.5281/zenodo.25405739) / [Code](https://github.com/yifen9/math/tree/main/papers/P0006))
+  - *Sharp Entropy Thresholds for Subgroups of (Z/4)^4 × (Z/2)^r* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/sharp-entropy-thresholds-subgroups-z4-4-z2-r.pdf) / [DOI](https://doi.org/10.5281/zenodo.25405739) / [Code](https://github.com/yifen9/math/tree/main/papers/P0006))
     - **Y. Li**
   - *Conversion Rates between Four-Party Tensors That Agree under Every Grouping* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/conversion-rates-four-party-tensors-agree-under-every-grouping.pdf) / [DOI](https://doi.org/10.5281/zenodo.25404884) / [Code](https://github.com/yifen9/math/tree/main/papers/P0005))
     - **Y. Li**
