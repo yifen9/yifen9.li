@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Prescribing Sofic Entropy Sequences along Normal p-Chains* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/prescribing-sofic-entropy-sequences-normal-p-chains.pdf) / [DOI](https://doi.org/10.5281/zenodo.25747899) / [Code](https://github.com/yifen9/math/tree/main/papers/P0061))
+    - **Y. Li**
   - *Sparsification and Non-Redundancy of Two-Qubit Hamiltonians with a Fixed Interaction* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/sparsification-non-redundancy-two-qubit-hamiltonians-fixed-interaction.pdf) / [DOI](https://doi.org/10.5281/zenodo.25747628) / [Code](https://github.com/yifen9/math/tree/main/papers/P0057))
     - **Y. Li**
   - *Fractional Haemers Bounds for XOR Game Graphs and Their Complements via Shared Flags* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/fractional-haemers-bounds-xor-game-graphs-complements-shared-flags.pdf) / [DOI](https://doi.org/10.5281/zenodo.25741829) / [Code](https://github.com/yifen9/math/tree/main/papers/P0043))
