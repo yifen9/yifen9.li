@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Nonvanishing Power Maps on Nilpotent Algebras and Contracted Semigroup Algebras* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/nonvanishing-power-maps-nilpotent-algebras-contracted-semigroup-algebras.pdf) / [DOI](https://doi.org/10.5281/zenodo.25736947) / [Code](https://github.com/yifen9/math/tree/main/papers/P0056))
+    - **Y. Li**
   - *Rigidity of Coordinate Systems with Few Bases or Small Information Defect* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rigidity-coordinate-systems-few-bases-small-information-defect.pdf) / [DOI](https://doi.org/10.5281/zenodo.25735865) / [Code](https://github.com/yifen9/math/tree/main/papers/P0031))
     - **Y. Li**
   - *Solution Density of Binary Semi-Linear Systems and Linear Hashing of Low-Degree Zero Sets* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/solution-density-binary-semi-linear-systems-linear-hashing-low-degree-zero-sets.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733211) / [Code](https://github.com/yifen9/math/tree/main/papers/P0051))
