@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Roots of p-Torsion Polynomials and the Structure of Truncated Augmentation Ideals of Finite Abelian p-Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/roots-p-torsion-polynomials-structure-truncated-augmentation-ideals-finite-abelian-p-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739431) / [Code](https://github.com/yifen9/math/tree/main/papers/P0033))
+    - **Y. Li**
   - *Rank and Logarithmic Image Bounds for Near-Additive Maps on Finite Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-logarithmic-image-bounds-near-additive-maps-finite-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738953) / [Code](https://github.com/yifen9/math/tree/main/papers/P0030))
     - **Y. Li**
   - *Spectral Information Inequalities for Uniform Edges of Biregular Graphs and a Shape Gap on Unbalanced Expanders* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-information-inequalities-uniform-edges-biregular-graphs-shape-gap-unbalanced-expanders.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738737) / [Code](https://github.com/yifen9/math/tree/main/papers/P0054))
