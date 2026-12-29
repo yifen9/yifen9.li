@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Logarithmic-Length Quadratic Index Codes with Coded Side Information and an Exponential Vector-Linear Lower Bound* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/logarithmic-length-quadratic-index-codes-coded-side-information-exponential-vector-linear-lower-bound.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738198) / [Code](https://github.com/yifen9/math/tree/main/papers/P0044))
+    - **Y. Li**
   - *Log-Sobolev Constants of Exchange Chains on Weighted Graphs with Bounded External Fields* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/log-sobolev-constants-exchange-chains-weighted-graphs-bounded-external-fields.pdf) / [DOI](https://doi.org/10.5281/zenodo.25737964) / [Code](https://github.com/yifen9/math/tree/main/papers/P0053))
     - **Y. Li**
   - *Nonvanishing Power Maps on Nilpotent Algebras and Contracted Semigroup Algebras* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/nonvanishing-power-maps-nilpotent-algebras-contracted-semigroup-algebras.pdf) / [DOI](https://doi.org/10.5281/zenodo.25736947) / [Code](https://github.com/yifen9/math/tree/main/papers/P0056))
