@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Rigidity of Coordinate Systems with Few Bases or Small Information Defect* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rigidity-coordinate-systems-few-bases-small-information-defect.pdf) / [DOI](https://doi.org/10.5281/zenodo.25735865) / [Code](https://github.com/yifen9/math/tree/main/papers/P0031))
+    - **Y. Li**
   - *Simultaneous Min-Entropy Smoothing of Families of Quantum Marginals* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/simultaneous-min-entropy-smoothing-families-quantum-marginals.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733808) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
     - **Y. Li**
   - *Solution Density of Binary Semi-Linear Systems and Linear Hashing of Low-Degree Zero Sets* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/solution-density-binary-semi-linear-systems-linear-hashing-low-degree-zero-sets.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733211) / [Code](https://github.com/yifen9/math/tree/main/papers/P0051))
