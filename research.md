@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Spectral Information Inequalities for Uniform Edges of Biregular Graphs and a Shape Gap on Unbalanced Expanders* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-information-inequalities-uniform-edges-biregular-graphs-shape-gap-unbalanced-expanders.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738737) / [Code](https://github.com/yifen9/math/tree/main/papers/P0054))
+    - **Y. Li**
   - *Uniform Rank Stability and Virtually Abelian Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/uniform-rank-stability-virtually-abelian-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738527) / [Code](https://github.com/yifen9/math/tree/main/papers/P0052))
     - **Y. Li**
   - *Logarithmic-Length Quadratic Index Codes with Coded Side Information and an Exponential Vector-Linear Lower Bound* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/logarithmic-length-quadratic-index-codes-coded-side-information-exponential-vector-linear-lower-bound.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738198) / [Code](https://github.com/yifen9/math/tree/main/papers/P0044))
