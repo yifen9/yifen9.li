@@ -15,8 +15,6 @@ title: "LI Yifeng"
 - **Dec 2026**
   - *Rigidity of Coordinate Systems with Few Bases or Small Information Defect* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rigidity-coordinate-systems-few-bases-small-information-defect.pdf) / [DOI](https://doi.org/10.5281/zenodo.25735865) / [Code](https://github.com/yifen9/math/tree/main/papers/P0031))
     - **Y. Li**
-  - *Simultaneous Min-Entropy Smoothing of Families of Quantum Marginals* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/simultaneous-min-entropy-smoothing-families-quantum-marginals.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733808) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
-    - **Y. Li**
   - *Solution Density of Binary Semi-Linear Systems and Linear Hashing of Low-Degree Zero Sets* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/solution-density-binary-semi-linear-systems-linear-hashing-low-degree-zero-sets.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733211) / [Code](https://github.com/yifen9/math/tree/main/papers/P0051))
     - **Y. Li**
   - *Dyadic Examples of Nonsofic Linear Sofic Kazhdan Groups and a Minor-Count Obstruction at Generators* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/dyadic-examples-nonsofic-linear-sofic-kazhdan-groups-minor-count-obstruction-generators.pdf) / [DOI](https://doi.org/10.5281/zenodo.25698966) / [Code](https://github.com/yifen9/math/tree/main/papers/P0027))
@@ -83,7 +81,7 @@ title: "LI Yifeng"
     - **Y. Li**
   - *Almost Commuting Pairs of Matrices Are Close in Rank to Commuting Pairs* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/almost-commuting-pairs-matrices-close-rank-commuting-pairs.pdf) / [DOI](https://doi.org/10.5281/zenodo.25529035) / [Code](https://github.com/yifen9/math/tree/main/papers/P0010))
     - **Y. Li**
-  - *A Characterisation of Simultaneous Min-Entropy Smoothing* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/characterisation-simultaneous-min-entropy-smoothing.pdf) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
+  - *Simultaneous Min-Entropy Smoothing of Families of Quantum Marginals* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/simultaneous-min-entropy-smoothing-families-quantum-marginals.pdf) / [DOI](https://doi.org/10.5281/zenodo.25733808) / [Code](https://github.com/yifen9/math/tree/main/papers/P0009))
     - **Y. Li**
   - *3-SAT under Small-Bias Promises on the Distribution of Satisfying Assignments* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/3sat-small-bias-promises-distribution-satisfying-assignments.pdf) / [DOI](https://doi.org/10.5281/zenodo.25415818) / [Code](https://github.com/yifen9/math/tree/main/papers/P0008))
     - **Y. Li**
