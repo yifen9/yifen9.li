@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Local Linear Certificates, Characteristic Separation and the Strassen Distortion of CAT(0) Spaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/local-linear-certificates-characteristic-separation-strassen-distortion-cat0-spaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25740242) / [Code](https://github.com/yifen9/math/tree/main/papers/P0036))
+    - **Y. Li**
   - *Uniform Monic Annihilators for Integral Permutation Relations in the Grothendieck Ring of Varieties* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/uniform-monic-annihilators-integral-permutation-relations-grothendieck-ring-varieties.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739525) / [Code](https://github.com/yifen9/math/tree/main/papers/P0034))
     - **Y. Li**
   - *Symmetric Quintic Forms and Non-Classical Polynomial Rank Linear in Partition Rank* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/symmetric-quintic-forms-non-classical-polynomial-rank-linear-partition-rank.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739451) / [Code](https://github.com/yifen9/math/tree/main/papers/P0055))
