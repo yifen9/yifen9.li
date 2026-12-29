@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Uniform Monic Annihilators for Integral Permutation Relations in the Grothendieck Ring of Varieties* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/uniform-monic-annihilators-integral-permutation-relations-grothendieck-ring-varieties.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739525) / [Code](https://github.com/yifen9/math/tree/main/papers/P0034))
+    - **Y. Li**
   - *Symmetric Quintic Forms and Non-Classical Polynomial Rank Linear in Partition Rank* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/symmetric-quintic-forms-non-classical-polynomial-rank-linear-partition-rank.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739451) / [Code](https://github.com/yifen9/math/tree/main/papers/P0055))
     - **Y. Li**
   - *Roots of p-Torsion Polynomials and the Structure of Truncated Augmentation Ideals of Finite Abelian p-Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/roots-p-torsion-polynomials-structure-truncated-augmentation-ideals-finite-abelian-p-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739431) / [Code](https://github.com/yifen9/math/tree/main/papers/P0033))
