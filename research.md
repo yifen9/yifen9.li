@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Symmetric Quintic Forms and Non-Classical Polynomial Rank Linear in Partition Rank* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/symmetric-quintic-forms-non-classical-polynomial-rank-linear-partition-rank.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739451) / [Code](https://github.com/yifen9/math/tree/main/papers/P0055))
+    - **Y. Li**
   - *Roots of p-Torsion Polynomials and the Structure of Truncated Augmentation Ideals of Finite Abelian p-Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/roots-p-torsion-polynomials-structure-truncated-augmentation-ideals-finite-abelian-p-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25739431) / [Code](https://github.com/yifen9/math/tree/main/papers/P0033))
     - **Y. Li**
   - *Rank and Logarithmic Image Bounds for Near-Additive Maps on Finite Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-logarithmic-image-bounds-near-additive-maps-finite-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738953) / [Code](https://github.com/yifen9/math/tree/main/papers/P0030))
