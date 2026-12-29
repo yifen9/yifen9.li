@@ -67,7 +67,7 @@ title: "LI Yifeng"
     - **Y. Li**
   - *The Strong Inverse Conjecture for Gowers Norms over Prime Fields and the Structure of p-Homogeneous Nilspaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/strong-inverse-conjecture-gowers-norms-prime-fields-structure-p-homogeneous-nilspaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616197) / [Code](https://github.com/yifen9/math/tree/main/papers/P0018))
     - **Y. Li**
-  - *Girth Bounds and Characteristic-Dependent Linear Coding Capacity in Undirected Multiple-Unicast Networks* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/girth-bounds-characteristic-dependent-linear-coding-capacity-undirected-multiple-unicast-networks.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616191) / [Code](https://github.com/yifen9/math/tree/main/papers/P0017))
+  - *Girth Bounds for Linear Network Coding in Characteristic Zero and Separations in Undirected Multiple Unicast* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/girth-bounds-linear-network-coding-characteristic-zero-separations-undirected-multiple-unicast.pdf) / [DOI](https://doi.org/10.5281/zenodo.25616191) / [Code](https://github.com/yifen9/math/tree/main/papers/P0017))
     - **Y. Li**
   - *A Sharp Lower Bound for the Gaussian First Moment of a Convex Cone* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/sharp-lower-bound-gaussian-first-moment-convex-cone.pdf) / [DOI](https://doi.org/10.5281/zenodo.25561171) / [Code](https://github.com/yifen9/math/tree/main/papers/P0015))
     - **Y. Li**
