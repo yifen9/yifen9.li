@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Optimal-Query Storage of One Bit with Known Fault Locations and Bounded Adaptivity* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/optimal-query-storage-one-bit-known-fault-locations-bounded-adaptivity.pdf) / [DOI](https://doi.org/10.5281/zenodo.25741082) / [Code](https://github.com/yifen9/math/tree/main/papers/P0045))
+    - **Y. Li**
   - *Random Restrictions of Kronecker Products: Entropy Polarization, Bit-MAP Decoding and Rank* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/random-restrictions-kronecker-products-entropy-polarization-bit-map-decoding-rank.pdf) / [DOI](https://doi.org/10.5281/zenodo.25740367) / [Code](https://github.com/yifen9/math/tree/main/papers/P0024))
     - **Y. Li**
   - *Local Linear Certificates, Characteristic Separation and the Strassen Distortion of CAT(0) Spaces* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/local-linear-certificates-characteristic-separation-strassen-distortion-cat0-spaces.pdf) / [DOI](https://doi.org/10.5281/zenodo.25740242) / [Code](https://github.com/yifen9/math/tree/main/papers/P0036))
