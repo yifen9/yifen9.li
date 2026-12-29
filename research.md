@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Rank and Logarithmic Image Bounds for Near-Additive Maps on Finite Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-logarithmic-image-bounds-near-additive-maps-finite-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738953) / [Code](https://github.com/yifen9/math/tree/main/papers/P0030))
+    - **Y. Li**
   - *Spectral Information Inequalities for Uniform Edges of Biregular Graphs and a Shape Gap on Unbalanced Expanders* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/spectral-information-inequalities-uniform-edges-biregular-graphs-shape-gap-unbalanced-expanders.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738737) / [Code](https://github.com/yifen9/math/tree/main/papers/P0054))
     - **Y. Li**
   - *Uniform Rank Stability and Virtually Abelian Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/uniform-rank-stability-virtually-abelian-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25738527) / [Code](https://github.com/yifen9/math/tree/main/papers/P0052))
