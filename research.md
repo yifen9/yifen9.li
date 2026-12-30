@@ -8,7 +8,7 @@ title: "LI Yifeng"
 
 # Research
 
-*More on: [Google Scholar](https://scholar.google.com/citations?user=e-onISEAAAAJ)*
+*More on: [OpenAlex](https://openalex.org/authors/A5133984290)*
 
 ## Working Papers
 

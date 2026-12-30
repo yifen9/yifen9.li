@@ -25,6 +25,7 @@ title: "LI Yifeng"
 ## Academic Identifier
 
 - [Google Scholar](https://scholar.google.com/citations?user=e-onISEAAAAJ)
+- [OpenAlex](https://openalex.org/authors/A5133984290)
 - [ORCID](https://orcid.org/0009-0001-3340-8104)
 
 ## E-mail
