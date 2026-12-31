@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Frobenius Flock Characteristic Sets of Matroids and Existential Difference Equations* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/frobenius-flock-characteristic-sets-matroids-existential-difference-equations.pdf) / [DOI](https://doi.org/10.5281/zenodo.25818086) / [Code](https://github.com/yifen9/math/tree/main/papers/P0058))
+    - **Y. Li**
   - *Rank Instability of Almost Commuting Triples* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-instability-almost-commuting-triples.pdf) / [DOI](https://doi.org/10.5281/zenodo.25748318) / [Code](https://github.com/yifen9/math/tree/main/papers/P0060))
     - **Y. Li**
   - *Prescribing Sofic Entropy Sequences along Normal p-Chains* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/prescribing-sofic-entropy-sequences-normal-p-chains.pdf) / [DOI](https://doi.org/10.5281/zenodo.25747899) / [Code](https://github.com/yifen9/math/tree/main/papers/P0061))
