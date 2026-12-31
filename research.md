@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Rank Approximation and Limiting Elementary Divisors for Free-by-Z_p Pro-p Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-approximation-limiting-elementary-divisors-free-by-zp-pro-p-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25826183) / [Code](https://github.com/yifen9/math/tree/main/papers/P0065))
+    - **Y. Li**
   - *Hughes-Free Division Rings for Graphs of Groups and Coherence of One-Relator Group Algebras* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/hughes-free-division-rings-graphs-of-groups-coherence-one-relator-group-algebras.pdf) / [DOI](https://doi.org/10.5281/zenodo.25825324) / [Code](https://github.com/yifen9/math/tree/main/papers/P0071))
     - **Y. Li**
   - *Entanglement-Assisted Shannon Capacity Can Exceed the Complex Haemers Bound* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/entanglement-assisted-shannon-capacity-can-exceed-the-complex-haemers-bound.pdf) / [DOI](https://doi.org/10.5281/zenodo.25822958) / [Code](https://github.com/yifen9/math/tree/main/papers/P0068))
