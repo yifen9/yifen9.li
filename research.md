@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Entanglement-Assisted Shannon Capacity Can Exceed the Complex Haemers Bound* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/entanglement-assisted-shannon-capacity-can-exceed-the-complex-haemers-bound.pdf) / [DOI](https://doi.org/10.5281/zenodo.25822958) / [Code](https://github.com/yifen9/math/tree/main/papers/P0068))
+    - **Y. Li**
   - *The Ingleton Region under Independent Repetition* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/the-ingleton-region-under-independent-repetition.pdf) / [DOI](https://doi.org/10.5281/zenodo.25822000) / [Code](https://github.com/yifen9/math/tree/main/papers/P0064))
     - **Y. Li**
   - *Regular Realizations of Sylvester Matrix Ranks and Linear Rank Inequalities* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/regular-realizations-sylvester-matrix-ranks-linear-rank-inequalities.pdf) / [DOI](https://doi.org/10.5281/zenodo.25818127) / [Code](https://github.com/yifen9/math/tree/main/papers/P0062))
