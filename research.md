@@ -15,6 +15,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Jan 2027**
+  - *Inner Rank and Weak Global Dimension of Free Power Series Rings over Principal Ideal and Valuation Domains* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/inner-rank-weak-global-dimension-free-power-series-rings-pid-valuation-domains.pdf) / [DOI](https://doi.org/10.5281/zenodo.25879068) / [Code](https://github.com/yifen9/math/tree/main/papers/P0063))
+    - **Y. Li**
   - *Petz–Rényi Graph Radii Beyond Order Two and the Entanglement-Assisted Spectrum* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/petz-renyi-graph-radii-beyond-order-two-entanglement-assisted-spectrum.pdf) / [DOI](https://doi.org/10.5281/zenodo.25878264) / [Code](https://github.com/yifen9/math/tree/main/papers/P0069))
     - **Y. Li**
   - *Three-Label Reduction for Gaussian Kernel Clustering near the Identity and Stability of Gaussian Propellers* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/three-label-reduction-gaussian-kernel-clustering-stability-gaussian-propellers.pdf) / [DOI](https://doi.org/10.5281/zenodo.25876501) / [Code](https://github.com/yifen9/math/tree/main/papers/P0059))
