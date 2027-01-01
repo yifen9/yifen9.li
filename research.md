@@ -13,6 +13,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Dec 2026**
+  - *Goldfeld's Conjecture over Every Number Field: Ranks of Quadratic Twists in Discriminant Order with Prescribed Local Classes* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/goldfelds-conjecture-over-every-number-field.pdf) / [DOI](https://doi.org/10.5281/zenodo.25857822) / [Code](https://github.com/yifen9/math/tree/main/papers/P0075))
+    - **Y. Li**
   - *Soficity, Linear Soficity and Finite Quotients of Picture Products* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/soficity-linear-soficity-finite-quotients-picture-products.pdf) / [DOI](https://doi.org/10.5281/zenodo.25829120) / [Code](https://github.com/yifen9/math/tree/main/papers/P0070))
     - **Y. Li**
   - *Maximal von Neumann Ranks, Atiyah Conjectures and Approximation for Graphs of Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/maximal-von-neumann-ranks-atiyah-conjectures-approximation-graphs-of-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25828063) / [Code](https://github.com/yifen9/math/tree/main/papers/P0072))
