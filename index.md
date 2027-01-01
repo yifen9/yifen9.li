@@ -44,7 +44,7 @@ title: "LI Yifeng"
     </p>
 
     <p>
-      My research interests lie in mathematics and the science of science.
+      My research interests lie in artificial intelligence, mathematics and the science of science.
     </p>
   </div>
 
@@ -55,7 +55,7 @@ title: "LI Yifeng"
     </p>
 
     <p>
-      His research interests lie in mathematics and the science of science.
+      His research interests lie in artificial intelligence, mathematics and the science of science.
     </p>
   </div>
 </div>
