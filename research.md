@@ -15,6 +15,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Jan 2027**
+  - *Rank Approximation over Division Rings from Growth of Abelianized Subgroup Images* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/rank-approximation-division-rings-growth-abelianized-subgroup-images.pdf) / [DOI](https://doi.org/10.5281/zenodo.25873966) / [Code](https://github.com/yifen9/math/tree/main/papers/P0073))
+    - **Y. Li**
   - *Goldfeld's Conjecture over Every Number Field: Ranks of Quadratic Twists in Discriminant Order with Prescribed Local Classes* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/goldfelds-conjecture-over-every-number-field.pdf) / [DOI](https://doi.org/10.5281/zenodo.25857822) / [Code](https://github.com/yifen9/math/tree/main/papers/P0075))
     - **Y. Li**
 - **Dec 2026**
