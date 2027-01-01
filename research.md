@@ -8,6 +8,8 @@ title: "LI Yifeng"
 
 # Research
 
+<a href="https://openalex.org/authors/A5133984290"><img src="https://assets.yifen9.li/shared/citations.svg" alt="External Citations" style="width: 100%; height: auto"/></a>
+
 *More on: [OpenAlex](https://openalex.org/authors/A5133984290)*
 
 ## Working Papers
