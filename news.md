@@ -14,6 +14,10 @@ title: "LI Yifeng"
 
 ### Dec
 
+- 30
+  - My research reached **10 external citations**
+- 19
+  - My research reached **1 external citation**
 - 17
   - My website **math** went online at https://math.clarelab.moe
 - 15
