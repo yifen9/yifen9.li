@@ -15,6 +15,8 @@ title: "LI Yifeng"
 ## Working Papers
 
 - **Jan 2027**
+  - *Generating Selmer Classes in Cyclic Twists of Odd Prime Degree* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/generating-selmer-classes-cyclic-twists-odd-prime-degree.pdf) / [DOI](https://doi.org/10.5281/zenodo.25887444) / [Code](https://github.com/yifen9/math/tree/main/papers/P0076))
+    - **Y. Li**
   - *Adjacent Class-Number Criteria for Pseudo-Nullity in Multiple Z_p-Extensions* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/adjacent-class-number-criteria-pseudo-nullity-multiple-zp-extensions.pdf) / [DOI](https://doi.org/10.5281/zenodo.25884605) / [Code](https://github.com/yifen9/math/tree/main/papers/P0074))
     - **Y. Li**
   - *Two-Generated Rank-Preserving Envelopes and Simple Kazhdan Groups* ([Preprint](https://assets.yifen9.li/projects/math/papers/preprint/two-generated-rank-preserving-envelopes-simple-kazhdan-groups.pdf) / [DOI](https://doi.org/10.5281/zenodo.25881546) / [Code](https://github.com/yifen9/math/tree/main/papers/P0067))
